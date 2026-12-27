@@ -142,7 +142,7 @@ Priority Rank,Name,Profession,Approximate Age,Date Added to Alivewatch,Change Si
 141,Robert Silverberg,Screenwriter,91,2024-01-03,▲21
 142,Douglas Wilder,Politician,95,2024-01-03,▲21
 143,Don DeLillo,Writer,90,2024-01-03,▲21
-144,Dana Scott,Mathematician,94,2024-01-03,▲22
+144,Dana Scott,Mathematician,94,2024-01-03,▲21
 145,Leonard Kleinrock,Mathematician,92,2024-01-03,▲22
 146,Marilyn Horne,Singer,92,2024-01-03,▲22
 147,Terry Riley,Composer,91,2024-01-03,▲24
@@ -159,8 +159,8 @@ Priority Rank,Name,Profession,Approximate Age,Date Added to Alivewatch,Change Si
 158,James B. Harris,Film,98,2024-01-03,▲25
 159,Caroline Graham,Screenwriter,95,2024-01-03,▲25
 160,HÃ©ctor Elizondo,Actor,90,2024-01-03,▲25
-161,Constance Towers,Singer,93,2024-01-03,▲25
-162,Lee Meriwether,Actor,91,2024-01-03,▲25
+161,Lee Meriwether,Actor,91,2024-01-03,▲26
+162,Constance Towers,Singer,93,2024-01-03,▲24
 163,Warren Beatty,Actor,89,2024-01-03,▲25
 164,John G. Thompson,Mathematician,94,2024-01-03,▲25
 165,Harrison Schmitt,Geologist,91,2024-01-03,▲25
@@ -213,8 +213,8 @@ Priority Rank,Name,Profession,Approximate Age,Date Added to Alivewatch,Change Si
 212,Philip Kaufman,Actor,90,2024-01-03,▲36
 213,Bernie Kopell,Screenwriter,93,2024-01-03,▲36
 214,Jim Dine,Painter,91,2024-01-03,▲36
-215,Yuan T. Lee,Chemist,90,2024-01-03,▲37
-216,Caldwell Esselstyn,Rower,93,2024-01-03,▲35
+215,Caldwell Esselstyn,Rower,93,2024-01-03,▲37
+216,Yuan T. Lee,Chemist,90,2024-01-03,▲35
 217,Elizabeth Dole,Politician,90,2024-01-03,▲36
 218,Richard Swinburne,Philosopher,92,2024-01-03,▲36
 219,Don Norman,Computer Scientist,91,2024-01-03,▲36
@@ -317,8 +317,8 @@ Priority Rank,Name,Profession,Approximate Age,Date Added to Alivewatch,Change Si
 316,Ted Nelson,Philosopher,89,2024-01-03,▲45
 317,Shirley Eaton,Actor,89,2024-01-03,▲45
 318,Frederic Raphael,Actor,95,2024-01-03,▲45
-319,Terry Gilliam,Film,86,2025-01-03,▲45
-320,Thea Musgrave,Composer,98,2024-01-03,▲45
+319,Terry Gilliam,Film,86,2025-01-03,▲46
+320,Thea Musgrave,Composer,98,2024-01-03,▲44
 321,Martin Sheen,Actor,86,2025-01-03,▲45
 322,Andrew Davies (writer),Screenwriter,90,2024-01-03,▲45
 323,Tom Jones (singer),Singer,86,2025-01-03,▲45
@@ -856,14 +856,14 @@ Priority Rank,Name,Profession,Approximate Age,Date Added to Alivewatch,Change Si
 855,Waris Hussein,Film,88,2024-01-03,▲8
 856,Ed Sanders,Music,87,2024-01-03,▲8
 857,Gene Chandler,Songwriter,89,2024-01-03,▲8
-858,John W. Snow,Politician,87,2024-01-03,▲9
-859,Carole Ann Ford,Actor,86,2025-01-03,▲7
+858,Carole Ann Ford,Actor,86,2025-01-03,▲8
+859,John W. Snow,Politician,87,2024-01-03,▲8
 860,Robin Knox-Johnston,Explorer,87,2024-01-03,▲8
 861,Vija Celmins,Painter,88,2024-01-03,▲8
 862,Doug Kershaw,Music,90,2024-01-03,▲8
 863,David Puttnam,Film,85,2026-01-01,🆕
-864,Marianna Hill,Actor,85,2026-01-01,🆕
-865,Julian Barbour,Physicist,89,2024-01-03,▲7
+864,Julian Barbour,Physicist,89,2024-01-03,▲8
+865,Marianna Hill,Actor,85,2026-01-01,🆕
 866,Josh McDowell,Christian Apologist,87,2024-01-03,▲8
 867,Alan Mullery,Football,85,2026-01-01,🆕
 868,Louis Wade Sullivan,Politician,93,2024-01-03,▲7
@@ -892,222 +892,221 @@ Priority Rank,Name,Profession,Approximate Age,Date Added to Alivewatch,Change Si
 891,Leroy Hood,Biologist,88,2024-01-03,▲3
 892,Robert Hooks,Actor,89,2024-01-03,▲3
 893,Peter Breggin,Psychiatrist,90,2024-01-03,▲3
-894,Justin Francis Rigali,Cardinal,91,2024-01-03,▲3
-895,Joanna Miles,Actor,86,2025-01-03,▲3
-896,Dennis DeConcini,Politician,89,2024-01-03,▲3
-897,Neil Sloane,Mathematician,87,2024-01-03,▲3
-898,Joe Pytka,Film,88,2024-01-03,▲3
-899,Jerry Colangelo,Basket,87,2024-01-03,▲3
-900,Barry De Vorzon,Composer,92,2024-01-03,▲3
-901,Del Harris,Basket,89,2024-01-03,▲4
-902,Ralph Gibson,Photographer,87,2024-01-03,▲5
-903,Adam Przeworski,Political Scientist,86,2025-01-03,▲5
-904,Lonnie Liston Smith,Composer,86,2025-01-03,▲5
-905,Patrick Robinson (author),Writer,87,2024-01-03,▲5
-906,Gary Chapman (author),Pastor,88,2024-01-03,▲5
-907,Ricky Tomlinson,Actor,87,2024-01-03,▲5
-908,Mike Mainieri,Composer,88,2024-01-03,▲5
-909,Frank Converse,Actor,88,2024-01-03,▲6
-910,Manuel Blum,Computer Scientist,88,2024-01-03,▲6
-911,John C. Wells,Linguist,87,2024-01-03,▲6
-912,James Glimm,Mathematician,92,2024-01-03,▲6
-913,Richard Zare,Chemist,87,2024-01-03,▲6
-914,Paul Winter,Composer,87,2024-01-03,▲6
-915,Otis Williams,Singer,85,2026-01-01,🆕
-916,David Jenkins (figure skater),Skater,90,2024-01-03,▲5
-917,"Christopher Tugendhat, Baron Tugendhat",Politician,89,2024-01-03,▲5
-918,Brian Bennett,Composer,86,2025-01-03,▲5
-919,Tony Hatch,Composer,87,2024-01-03,▲5
-920,Steven Lukes,Sociologist,85,2026-01-01,🆕
-921,John W. Dower,Author,88,2024-01-03,▲4
-922,Mary Ann Glendon,Diplomat,88,2024-01-03,▲4
-923,Ric O'Barry,Activist,87,2024-01-03,▲4
-924,David Price (American politician),Politician,86,2025-01-03,▲4
-925,Ian Underwood,Music,87,2024-01-03,▲5
-926,Tom Monaghan,Entrepreneur,89,2024-01-03,▲5
-927,Alan Ford (actor),Actor,88,2024-01-03,▲5
-928,Zandra Rhodes,Designer,86,2025-01-03,▲5
-929,Peter Bonerz,Film,88,2024-01-03,▲5
-930,Maulana Karenga,Writer,85,2026-01-01,🆕
-931,Martin Jarvis (actor),Actor,85,2026-01-01,🆕
-932,Joyce Johnson,Novelist,91,2024-01-03,▲3
-933,Andrew Neiderman,Screenwriter,86,2025-01-03,▲3
-934,David A. Kolb,Education,87,2024-01-03,▲3
-935,Carol Morris,Model,90,2024-01-03,▲4
-936,Charles Fox (composer),Composer,86,2025-01-03,▲4
-937,Chuck Robb,Politician,87,2024-01-03,▲4
-938,Bruce Welch,Guitar,85,2026-01-01,🆕
-939,James Bolam,Actor,91,2024-01-03,▲3
-940,Robin Hartshorne,Mathematician,88,2024-01-03,▲3
-941,Lawrence Pressman,Film,87,2024-01-03,▲3
-942,Barry Cunliffe,Anthropologist,87,2024-01-03,▲3
-943,BarBara Luna,Actor,87,2024-01-03,▲3
-944,Joan Tower,Conductor,88,2024-01-03,▲3
-945,Joe Gibbs,Nascar,86,2025-01-03,▲3
-946,Nancy Coover Andreasen,Psychiatrist,88,2024-01-03,▲3
-947,Jack R. Lousma,Aeronautical,90,2024-01-03,▲3
-948,John Henry Schwarz,Physicist,85,2026-01-01,🆕
-949,Tommy Tune,Choreographer,87,2024-01-03,▲2
-950,Martin Carthy,Guitar,85,2026-01-01,🆕
-951,Gloria Allred,Law,85,2026-01-01,🆕
-952,Joe Brown (singer),Guitar,85,2026-01-01,🆕
-953,Gary Bartz,Composer,86,2025-01-03,▼1
-954,Connie Mack III,Politician,86,2025-01-03,▼1
-955,John Carter (Texas politician),Politician,85,2026-01-01,🆕
-956,Bradford Parkinson,Engineer,91,2024-01-03,▼2
-957,Olu Dara,Singer,85,2026-01-01,🆕
-958,Luis Rafael SÃ¡nchez,Novelist,90,2024-01-03,▼3
-959,Billy Boy Arnold,Singer,91,2024-01-03,▼3
-960,Grace Coddington,Model,85,2026-01-01,🆕
-961,Benjamin Zander,Conductor,87,2024-01-03,▼4
-962,Tom Flores,Coach,89,2024-01-03,▼4
-963,Marian Wright Edelman,Lawyer,87,2024-01-03,▼4
-964,Juliet Mitchell,Psychologist,86,2025-01-03,▼4
-965,Renata Adler,Novelist,88,2024-01-03,▼4
-966,Tony Darrow,Actor,88,2024-01-03,▼4
-967,Keith Ward,Theologian,88,2024-01-03,▼4
-968,John Kingman,Mathematician,87,2024-01-03,▼4
-969,Danny K. Davis,Politician,85,2026-01-01,🆕
-970,Quinlan Terry,Architect,89,2024-01-03,▼5
-971,Michael Mukasey,Judge,85,2026-01-01,🆕
-972,Sam Farr,Politician,85,2026-01-01,🆕
-973,Richard Lindzen,Physicist,86,2025-01-03,▼5
-974,John Edgar Wideman,Writer,85,2026-01-01,🆕
-975,Dave Brock,Singer,85,2026-01-01,🆕
-976,Jerry Spinelli,Writer,85,2026-01-01,🆕
-977,Lesley Stahl,Journalist,85,2026-01-01,🆕
-978,Bill Parcells,Coach,85,2026-01-01,🆕
-979,Bob Lilly,Football,87,2024-01-03,▼10
-980,Tony Ross,Writer,88,2024-01-03,▼10
-981,Maury Povich,Presenter,87,2024-01-03,▼10
-982,Derek Bell (racing driver),Driver,85,2026-01-01,🆕
-983,Martin Sherman,Screenwriter,88,2024-01-03,▼11
-984,Onora O'Neill,Philosopher,85,2026-01-01,🆕
-985,Joe Alves,Film,90,2024-01-03,▼12
-986,Tony Anthony (actor),Actor,89,2024-01-03,▼12
-987,Dennis Tito,Entrepreneur,86,2025-01-03,▼12
-988,Janette Scott,Actor,88,2024-01-03,▼12
-989,"Caroline Cox, Baroness Cox",Politician,89,2024-01-03,▼12
-990,Marty Wilde,Singer,87,2024-01-03,▼12
-991,Michael Edwards (literary scholar),Writer,88,2024-01-03,▼12
-992,Helen Donath,Singer,86,2025-01-03,▼11
-993,Philippe de Montebello,Art Historian,90,2024-01-03,▼11
-994,Denis Noble,Biologist,90,2024-01-03,▼11
-995,Ted Kaufman,Politician,87,2024-01-03,▼11
-996,Michael Cook (historian),Historian,86,2025-01-03,▼11
-997,Peter Suschitzky,Cinema,85,2026-01-01,🆕
-998,Lawrence Schiller,Film,90,2024-01-03,▼12
-999,Jeffrey Moussaieff Masson,Writer,85,2026-01-01,🆕
-1000,Albert Mehrabian,Psychologist,87,2024-01-03,▼13
-1001,Arthur Jaffe,Mathematician,89,2024-01-03,▼13
-1002,Kim Weston,Singer,87,2024-01-03,▼13
-1003,Joel Cox,Film,85,2026-01-01,🆕
-1004,Bailey Howell,Basket,89,2024-01-03,▼14
-1005,John C. Malone,Billionaire,85,2026-01-01,🆕
-1006,Marc Norman,Screenwriter,85,2026-01-01,🆕
-1007,Satch Sanders,Basket,88,2024-01-03,▼16
-1008,Lucille Roybal-Allard,Politician,85,2026-01-01,🆕
-1009,Michael Fried,Art Historian,87,2024-01-03,▼17
-1010,Harrison Page,Actor,85,2026-01-01,🆕
-1011,Bennie Maupin,Clarinet,86,2025-01-03,▼18
-1012,Frank McLintock,Football,87,2024-01-03,▼18
-1013,Nancy Farmer,Writer,85,2026-01-01,🆕
-1014,Christina Crawford,Actor,87,2024-01-03,▼19
-1015,Richard D. Ryder,Psychologist,86,2025-01-03,▼19
-1016,Robert Hass,Poet,85,2026-01-01,🆕
-1017,Connie Mason,Actor,89,2024-01-03,▼20
-1018,Dan Burton,Politician,88,2024-01-03,▼20
-1019,Larry Bryggman,Actor,88,2024-01-03,▼20
-1020,Chuck Rainey,Music,86,2025-01-03,▼20
-1021,Bobby Rush (musician),Composer,86,2025-01-03,▼20
-1022,John Hough (director),Film,85,2026-01-01,🆕
-1023,Peter Gerety,Actor,86,2025-01-03,▼21
-1024,Dave Obey,Politician,88,2024-01-03,▼21
-1025,Tony Palmer,Film,85,2026-01-01,🆕
-1026,Charlie McCoy,Singer,85,2026-01-01,🆕
-1027,Billy Hart,Music,86,2025-01-03,▼23
-1028,Willie John McBride,Player,86,2025-01-03,▼23
-1029,Louis Hayes,Music,89,2024-01-03,▼23
-1030,David Aaker,Economist,88,2024-01-03,▼23
-1031,Jon Halliday,Historian,87,2024-01-03,▼23
-1032,Lucinda Childs,Choreographer,86,2025-01-03,▼23
-1033,David Broome,Jumper,86,2025-01-03,▼23
-1034,Gordon Milne,Football,89,2024-01-03,▼23
-1035,Gerry Bamman,Actor,85,2026-01-01,🆕
-1036,Marilyn Strathern,Anthropologist,85,2026-01-01,🆕
-1037,Stephen J. Lippard,Chemist,86,2025-01-03,▼25
-1038,Larry Bell (artist),Sculptor,87,2024-01-03,▼25
-1039,Annette Peacock,Pianist,85,2026-01-01,🆕
-1040,Ina May Gaskin,Midwife,86,2025-01-03,▼26
-1041,Richard Chew,Film,86,2025-01-03,▼26
-1042,Stephen Krashen,Professor,85,2026-01-01,🆕
-1043,Clive Wearing,Conductor,88,2024-01-03,▼27
-1044,Jennifer Warren,Actor,85,2026-01-01,🆕
-1045,John Berendt,Writer,87,2024-01-03,▼28
-1046,Tom Meschery,Basket,88,2024-01-03,▼28
-1047,Robert Swindells,Writer,87,2024-01-03,▼28
-1048,Jerry Scheff,Music,85,2026-01-01,🆕
-1049,James E. Gunn (astronomer),Astronomer,88,2024-01-03,▼29
-1050,Geoffrey Boycott,Cricket,86,2025-01-03,▼29
-1051,Ben Cayetano,Politician,87,2024-01-03,▼29
-1052,James Fargo,Film,88,2024-01-03,▼29
-1053,Harry Northup,Actor,86,2025-01-03,▼29
-1054,Roger Taylor (tennis),Player,85,2026-01-01,🆕
-1055,Chu Ching-wu,Physicist,85,2026-01-01,🆕
-1056,Mike Medavoy,Actor,85,2026-01-01,🆕
-1057,Beth Fowler,Actor,86,2025-01-03,▼32
-1058,Taylor Wang,Astronaut,86,2025-01-03,▼32
-1059,Philip Proctor,Actor,86,2025-01-03,▼32
-1060,Tony Asher,Songwriter,87,2024-01-03,▼32
-1061,Ronald Isley,Singer,85,2026-01-01,🆕
-1062,Arthur Elgort,Photographer,86,2025-01-03,▼33
-1063,Martin Waddell,Writer,85,2026-01-01,🆕
-1064,John Steel (drummer),Music,85,2026-01-01,🆕
-1065,Norman Fairclough,Linguist,85,2026-01-01,🆕
-1066,Terry Paine,Football,87,2024-01-03,▼36
-1067,Marv Albert,Sport,85,2026-01-01,🆕
-1068,Lance Alworth,Football,86,2025-01-03,▼36
-1069,Jake Holmes,Singer,87,2024-01-03,▼36
-1070,Paula Gosling,Novelist,87,2024-01-03,▼36
-1071,Brian Holland,Singer,85,2026-01-01,🆕
-1072,Marco St. John,Actor,87,2024-01-03,▼37
-1073,Lawrence Foster,Conductor,85,2026-01-01,🆕
-1074,Stanley Mouse,Painter,86,2025-01-03,▼38
-1075,Roger Kellaway,Composer,87,2024-01-03,▼37
-1076,Thomas McGuane,Writer,87,2024-01-03,▼37
-1077,John De Andrea,Artist,85,2026-01-01,🆕
-1078,Stephen H. Burum,Cinema,87,2024-01-03,▼38
-1079,Michael Wadleigh,Film,87,2024-01-03,▼38
-1080,Penny Fuller,Actor,86,2025-01-03,▼38
-1081,Eddie Daniels,Clarinet,85,2026-01-01,🆕
-1082,RubÃ©n Hinojosa,Politician,86,2025-01-03,▼39
-1083,Matthew F. Leonetti,Cinema,85,2026-01-01,🆕
-1084,"Bob Wilson (footballer, born 1941)",Football,85,2026-01-01,🆕
-1085,David Parnas,Computer Scientist,85,2026-01-01,🆕
-1086,Kevin Crossley-Holland,Writer,85,2026-01-01,🆕
-1087,Ernest Sosa,Philosopher,86,2025-01-03,▼43
-1088,Louise Sorel,Actor,86,2025-01-03,▼43
-1089,Michael Gorman (librarian),Librarian,85,2026-01-01,🆕
-1090,John Cornwell (writer),Novelist,86,2025-01-03,▼44
-1091,Daniel Goldin,Politician,86,2025-01-03,▼44
-1092,Kenneth Binmore,Economist,86,2025-01-03,▼44
-1093,Richard Edlund,Special Effects,86,2025-01-03,▼44
-1094,Wyche Fowler,Politician,86,2025-01-03,▼44
-1095,Delia Smith,Broadcast,85,2026-01-01,🆕
-1096,Lynn Hershman Leeson,Screenwriter,85,2026-01-01,🆕
-1097,Laurence Tribe,Lawyer,85,2026-01-01,🆕
-1098,Alan Furst,Author,85,2026-01-01,🆕
-1099,Roscoe Mitchell,Composer,86,2025-01-03,▼48
-1100,Jo Ann Pflug,Actor,86,2025-01-03,▼48
-1101,Simon Langton (television director),Producer,85,2026-01-01,🆕
-1102,Richard Tuttle,Sculptor,85,2026-01-01,🆕
-1103,Frances Mayes,Novelist,86,2025-01-03,▼50
-1104,David Ackroyd,Actor,86,2025-01-03,▼50
-1105,Deanna Dunagan,Actor,86,2025-01-03,▼50
-1106,Howard Berman,Politician,85,2026-01-01,🆕
-1107,Gary K. Wolf,Writer,85,2026-01-01,🆕
-1108,Dr. Demento,Music,85,2026-01-01,🆕
-1109,George Smith (chemist),Chemist,85,2026-01-01,🆕
-1110,Alan Lowenthal,Politician,85,2026-01-01,🆕
-1111,Roy Marsden,Actor,85,2026-01-01,🆕
-1112,Ron Jones (teacher),Teacher,85,2026-01-01,🆕
+894,Joanna Miles,Actor,86,2025-01-03,▲4
+895,Dennis DeConcini,Politician,89,2024-01-03,▲4
+896,Neil Sloane,Mathematician,87,2024-01-03,▲4
+897,Joe Pytka,Film,88,2024-01-03,▲4
+898,Jerry Colangelo,Basket,87,2024-01-03,▲4
+899,Barry De Vorzon,Composer,92,2024-01-03,▲4
+900,Del Harris,Basket,89,2024-01-03,▲5
+901,Ralph Gibson,Photographer,87,2024-01-03,▲6
+902,Adam Przeworski,Political Scientist,86,2025-01-03,▲6
+903,Lonnie Liston Smith,Composer,86,2025-01-03,▲6
+904,Patrick Robinson (author),Writer,87,2024-01-03,▲6
+905,Gary Chapman (author),Pastor,88,2024-01-03,▲6
+906,Ricky Tomlinson,Actor,87,2024-01-03,▲6
+907,Mike Mainieri,Composer,88,2024-01-03,▲6
+908,Frank Converse,Actor,88,2024-01-03,▲7
+909,Manuel Blum,Computer Scientist,88,2024-01-03,▲7
+910,John C. Wells,Linguist,87,2024-01-03,▲7
+911,James Glimm,Mathematician,92,2024-01-03,▲7
+912,Richard Zare,Chemist,87,2024-01-03,▲7
+913,Paul Winter,Composer,87,2024-01-03,▲7
+914,Otis Williams,Singer,85,2026-01-01,🆕
+915,David Jenkins (figure skater),Skater,90,2024-01-03,▲6
+916,"Christopher Tugendhat, Baron Tugendhat",Politician,89,2024-01-03,▲6
+917,Brian Bennett,Composer,86,2025-01-03,▲6
+918,Tony Hatch,Composer,87,2024-01-03,▲6
+919,Steven Lukes,Sociologist,85,2026-01-01,🆕
+920,John W. Dower,Author,88,2024-01-03,▲5
+921,Mary Ann Glendon,Diplomat,88,2024-01-03,▲5
+922,Ric O'Barry,Activist,87,2024-01-03,▲5
+923,David Price (American politician),Politician,86,2025-01-03,▲5
+924,Ian Underwood,Music,87,2024-01-03,▲6
+925,Tom Monaghan,Entrepreneur,89,2024-01-03,▲6
+926,Alan Ford (actor),Actor,88,2024-01-03,▲6
+927,Zandra Rhodes,Designer,86,2025-01-03,▲6
+928,Peter Bonerz,Film,88,2024-01-03,▲6
+929,Maulana Karenga,Writer,85,2026-01-01,🆕
+930,Martin Jarvis (actor),Actor,85,2026-01-01,🆕
+931,Joyce Johnson,Novelist,91,2024-01-03,▲4
+932,Andrew Neiderman,Screenwriter,86,2025-01-03,▲4
+933,David A. Kolb,Education,87,2024-01-03,▲4
+934,Carol Morris,Model,90,2024-01-03,▲5
+935,Charles Fox (composer),Composer,86,2025-01-03,▲5
+936,Chuck Robb,Politician,87,2024-01-03,▲5
+937,Bruce Welch,Guitar,85,2026-01-01,🆕
+938,James Bolam,Actor,91,2024-01-03,▲4
+939,Robin Hartshorne,Mathematician,88,2024-01-03,▲4
+940,Lawrence Pressman,Film,87,2024-01-03,▲4
+941,Barry Cunliffe,Anthropologist,87,2024-01-03,▲4
+942,BarBara Luna,Actor,87,2024-01-03,▲4
+943,Joan Tower,Conductor,88,2024-01-03,▲4
+944,Joe Gibbs,Nascar,86,2025-01-03,▲4
+945,Nancy Coover Andreasen,Psychiatrist,88,2024-01-03,▲4
+946,Jack R. Lousma,Aeronautical,90,2024-01-03,▲4
+947,John Henry Schwarz,Physicist,85,2026-01-01,🆕
+948,Tommy Tune,Choreographer,87,2024-01-03,▲3
+949,Martin Carthy,Guitar,85,2026-01-01,🆕
+950,Gloria Allred,Law,85,2026-01-01,🆕
+951,Joe Brown (singer),Guitar,85,2026-01-01,🆕
+952,Gary Bartz,Composer,86,2025-01-03,–
+953,Connie Mack III,Politician,86,2025-01-03,–
+954,John Carter (Texas politician),Politician,85,2026-01-01,🆕
+955,Bradford Parkinson,Engineer,91,2024-01-03,▼1
+956,Olu Dara,Singer,85,2026-01-01,🆕
+957,Luis Rafael SÃ¡nchez,Novelist,90,2024-01-03,▼2
+958,Billy Boy Arnold,Singer,91,2024-01-03,▼2
+959,Grace Coddington,Model,85,2026-01-01,🆕
+960,Benjamin Zander,Conductor,87,2024-01-03,▼3
+961,Tom Flores,Coach,89,2024-01-03,▼3
+962,Marian Wright Edelman,Lawyer,87,2024-01-03,▼3
+963,Juliet Mitchell,Psychologist,86,2025-01-03,▼3
+964,Renata Adler,Novelist,88,2024-01-03,▼3
+965,Tony Darrow,Actor,88,2024-01-03,▼3
+966,Keith Ward,Theologian,88,2024-01-03,▼3
+967,John Kingman,Mathematician,87,2024-01-03,▼3
+968,Danny K. Davis,Politician,85,2026-01-01,🆕
+969,Quinlan Terry,Architect,89,2024-01-03,▼4
+970,Michael Mukasey,Judge,85,2026-01-01,🆕
+971,Sam Farr,Politician,85,2026-01-01,🆕
+972,Richard Lindzen,Physicist,86,2025-01-03,▼4
+973,John Edgar Wideman,Writer,85,2026-01-01,🆕
+974,Dave Brock,Singer,85,2026-01-01,🆕
+975,Jerry Spinelli,Writer,85,2026-01-01,🆕
+976,Lesley Stahl,Journalist,85,2026-01-01,🆕
+977,Bill Parcells,Coach,85,2026-01-01,🆕
+978,Bob Lilly,Football,87,2024-01-03,▼9
+979,Tony Ross,Writer,88,2024-01-03,▼9
+980,Maury Povich,Presenter,87,2024-01-03,▼9
+981,Derek Bell (racing driver),Driver,85,2026-01-01,🆕
+982,Martin Sherman,Screenwriter,88,2024-01-03,▼10
+983,Onora O'Neill,Philosopher,85,2026-01-01,🆕
+984,Joe Alves,Film,90,2024-01-03,▼11
+985,Tony Anthony (actor),Actor,89,2024-01-03,▼11
+986,Dennis Tito,Entrepreneur,86,2025-01-03,▼11
+987,Janette Scott,Actor,88,2024-01-03,▼11
+988,"Caroline Cox, Baroness Cox",Politician,89,2024-01-03,▼11
+989,Marty Wilde,Singer,87,2024-01-03,▼11
+990,Michael Edwards (literary scholar),Writer,88,2024-01-03,▼11
+991,Helen Donath,Singer,86,2025-01-03,▼10
+992,Philippe de Montebello,Art Historian,90,2024-01-03,▼10
+993,Denis Noble,Biologist,90,2024-01-03,▼10
+994,Ted Kaufman,Politician,87,2024-01-03,▼10
+995,Michael Cook (historian),Historian,86,2025-01-03,▼10
+996,Peter Suschitzky,Cinema,85,2026-01-01,🆕
+997,Lawrence Schiller,Film,90,2024-01-03,▼11
+998,Jeffrey Moussaieff Masson,Writer,85,2026-01-01,🆕
+999,Albert Mehrabian,Psychologist,87,2024-01-03,▼12
+1000,Arthur Jaffe,Mathematician,89,2024-01-03,▼12
+1001,Kim Weston,Singer,87,2024-01-03,▼12
+1002,Joel Cox,Film,85,2026-01-01,🆕
+1003,Bailey Howell,Basket,89,2024-01-03,▼13
+1004,John C. Malone,Billionaire,85,2026-01-01,🆕
+1005,Marc Norman,Screenwriter,85,2026-01-01,🆕
+1006,Satch Sanders,Basket,88,2024-01-03,▼15
+1007,Lucille Roybal-Allard,Politician,85,2026-01-01,🆕
+1008,Michael Fried,Art Historian,87,2024-01-03,▼16
+1009,Harrison Page,Actor,85,2026-01-01,🆕
+1010,Bennie Maupin,Clarinet,86,2025-01-03,▼17
+1011,Frank McLintock,Football,87,2024-01-03,▼17
+1012,Nancy Farmer,Writer,85,2026-01-01,🆕
+1013,Christina Crawford,Actor,87,2024-01-03,▼18
+1014,Richard D. Ryder,Psychologist,86,2025-01-03,▼18
+1015,Robert Hass,Poet,85,2026-01-01,🆕
+1016,Connie Mason,Actor,89,2024-01-03,▼19
+1017,Dan Burton,Politician,88,2024-01-03,▼19
+1018,Larry Bryggman,Actor,88,2024-01-03,▼19
+1019,Chuck Rainey,Music,86,2025-01-03,▼19
+1020,Bobby Rush (musician),Composer,86,2025-01-03,▼19
+1021,John Hough (director),Film,85,2026-01-01,🆕
+1022,Peter Gerety,Actor,86,2025-01-03,▼20
+1023,Dave Obey,Politician,88,2024-01-03,▼20
+1024,Tony Palmer,Film,85,2026-01-01,🆕
+1025,Charlie McCoy,Singer,85,2026-01-01,🆕
+1026,Billy Hart,Music,86,2025-01-03,▼22
+1027,Willie John McBride,Player,86,2025-01-03,▼22
+1028,Louis Hayes,Music,89,2024-01-03,▼22
+1029,David Aaker,Economist,88,2024-01-03,▼22
+1030,Jon Halliday,Historian,87,2024-01-03,▼22
+1031,Lucinda Childs,Choreographer,86,2025-01-03,▼22
+1032,David Broome,Jumper,86,2025-01-03,▼22
+1033,Gordon Milne,Football,89,2024-01-03,▼22
+1034,Gerry Bamman,Actor,85,2026-01-01,🆕
+1035,Marilyn Strathern,Anthropologist,85,2026-01-01,🆕
+1036,Stephen J. Lippard,Chemist,86,2025-01-03,▼24
+1037,Larry Bell (artist),Sculptor,87,2024-01-03,▼24
+1038,Annette Peacock,Pianist,85,2026-01-01,🆕
+1039,Ina May Gaskin,Midwife,86,2025-01-03,▼25
+1040,Richard Chew,Film,86,2025-01-03,▼25
+1041,Stephen Krashen,Professor,85,2026-01-01,🆕
+1042,Clive Wearing,Conductor,88,2024-01-03,▼26
+1043,Jennifer Warren,Actor,85,2026-01-01,🆕
+1044,John Berendt,Writer,87,2024-01-03,▼27
+1045,Tom Meschery,Basket,88,2024-01-03,▼27
+1046,Robert Swindells,Writer,87,2024-01-03,▼27
+1047,Jerry Scheff,Music,85,2026-01-01,🆕
+1048,James E. Gunn (astronomer),Astronomer,88,2024-01-03,▼28
+1049,Geoffrey Boycott,Cricket,86,2025-01-03,▼28
+1050,Ben Cayetano,Politician,87,2024-01-03,▼28
+1051,James Fargo,Film,88,2024-01-03,▼28
+1052,Harry Northup,Actor,86,2025-01-03,▼28
+1053,Roger Taylor (tennis),Player,85,2026-01-01,🆕
+1054,Chu Ching-wu,Physicist,85,2026-01-01,🆕
+1055,Mike Medavoy,Actor,85,2026-01-01,🆕
+1056,Beth Fowler,Actor,86,2025-01-03,▼31
+1057,Taylor Wang,Astronaut,86,2025-01-03,▼31
+1058,Philip Proctor,Actor,86,2025-01-03,▼31
+1059,Tony Asher,Songwriter,87,2024-01-03,▼31
+1060,Ronald Isley,Singer,85,2026-01-01,🆕
+1061,Arthur Elgort,Photographer,86,2025-01-03,▼32
+1062,Martin Waddell,Writer,85,2026-01-01,🆕
+1063,John Steel (drummer),Music,85,2026-01-01,🆕
+1064,Norman Fairclough,Linguist,85,2026-01-01,🆕
+1065,Terry Paine,Football,87,2024-01-03,▼35
+1066,Marv Albert,Sport,85,2026-01-01,🆕
+1067,Lance Alworth,Football,86,2025-01-03,▼35
+1068,Jake Holmes,Singer,87,2024-01-03,▼35
+1069,Paula Gosling,Novelist,87,2024-01-03,▼35
+1070,Brian Holland,Singer,85,2026-01-01,🆕
+1071,Marco St. John,Actor,87,2024-01-03,▼36
+1072,Lawrence Foster,Conductor,85,2026-01-01,🆕
+1073,Stanley Mouse,Painter,86,2025-01-03,▼37
+1074,Roger Kellaway,Composer,87,2024-01-03,▼36
+1075,Thomas McGuane,Writer,87,2024-01-03,▼36
+1076,John De Andrea,Artist,85,2026-01-01,🆕
+1077,Stephen H. Burum,Cinema,87,2024-01-03,▼37
+1078,Michael Wadleigh,Film,87,2024-01-03,▼37
+1079,Penny Fuller,Actor,86,2025-01-03,▼37
+1080,Eddie Daniels,Clarinet,85,2026-01-01,🆕
+1081,RubÃ©n Hinojosa,Politician,86,2025-01-03,▼38
+1082,Matthew F. Leonetti,Cinema,85,2026-01-01,🆕
+1083,"Bob Wilson (footballer, born 1941)",Football,85,2026-01-01,🆕
+1084,David Parnas,Computer Scientist,85,2026-01-01,🆕
+1085,Kevin Crossley-Holland,Writer,85,2026-01-01,🆕
+1086,Ernest Sosa,Philosopher,86,2025-01-03,▼42
+1087,Louise Sorel,Actor,86,2025-01-03,▼42
+1088,Michael Gorman (librarian),Librarian,85,2026-01-01,🆕
+1089,John Cornwell (writer),Novelist,86,2025-01-03,▼43
+1090,Daniel Goldin,Politician,86,2025-01-03,▼43
+1091,Kenneth Binmore,Economist,86,2025-01-03,▼43
+1092,Richard Edlund,Special Effects,86,2025-01-03,▼43
+1093,Wyche Fowler,Politician,86,2025-01-03,▼43
+1094,Delia Smith,Broadcast,85,2026-01-01,🆕
+1095,Lynn Hershman Leeson,Screenwriter,85,2026-01-01,🆕
+1096,Laurence Tribe,Lawyer,85,2026-01-01,🆕
+1097,Alan Furst,Author,85,2026-01-01,🆕
+1098,Roscoe Mitchell,Composer,86,2025-01-03,▼47
+1099,Jo Ann Pflug,Actor,86,2025-01-03,▼47
+1100,Simon Langton (television director),Producer,85,2026-01-01,🆕
+1101,Richard Tuttle,Sculptor,85,2026-01-01,🆕
+1102,Frances Mayes,Novelist,86,2025-01-03,▼49
+1103,David Ackroyd,Actor,86,2025-01-03,▼49
+1104,Deanna Dunagan,Actor,86,2025-01-03,▼49
+1105,Howard Berman,Politician,85,2026-01-01,🆕
+1106,Gary K. Wolf,Writer,85,2026-01-01,🆕
+1107,Dr. Demento,Music,85,2026-01-01,🆕
+1108,George Smith (chemist),Chemist,85,2026-01-01,🆕
+1109,Alan Lowenthal,Politician,85,2026-01-01,🆕
+1110,Roy Marsden,Actor,85,2026-01-01,🆕
+1111,Ron Jones (teacher),Teacher,85,2026-01-01,🆕
